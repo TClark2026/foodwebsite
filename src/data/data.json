@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "title": "Margherita Pizza",
+    "imageSrc": "https://images.pexels.com/photos/825661/pexels-photo-825661.jpeg",
+    "vegitarian": true
+  },
+  {
+    "id": "2",
+    "title": "Cheeseburger",
+    "imageSrc": "https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg",
+    "vegitarian": false
+  },
+  {
+    "id": "3",
+    "title": "Greek Salad",
+    "imageSrc": "https://images.pexels.com/photos/1213710/pexels-photo-1213710.jpeg",
+    "vegitarian": true
+  },
+  {
+    "id": "4",
+    "title": "Spaghetti Bolognese",
+    "imageSrc": "https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg",
+    "vegitarian": false
+  },
+  {
+    "id": "5",
+    "title": "Avocado Toast",
+    "imageSrc": "https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg",
+    "vegitarian": true
+  },
+  {
+    "id": "6",
+    "title": "Chicken Curry",
+    "imageSrc": "https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg",
+    "vegitarian": false
+  },
+  {
+    "id": "7",
+    "title": "Vegetable Stir Fry",
+    "imageSrc": "https://images.pexels.com/photos/1435904/pexels-photo-1435904.jpeg",
+    "vegitarian": true
+  },
+  {
+    "id": "8",
+    "title": "Sushi Platter",
+    "imageSrc": "https://images.pexels.com/photos/357756/pexels-photo-357756.jpeg",
+    "vegitarian": false
+  },
+  {
+    "id": "9",
+    "title": "Pancakes with Berries",
+    "imageSrc": "https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg",
+    "vegitarian": true
+  },
+  {
+    "id": "10",
+    "title": "Grilled Steak",
+    "imageSrc": "https://images.pexels.com/photos/675951/pexels-photo-675951.jpeg",
+    "vegitarian": false
+  }
+]

@@ -1,0 +1,65 @@
+:root {
+	--dim-grey: #706c61ff;
+	--muted-teal: #899e8bff;
+	--muted-teal-2: #99c5b5ff;
+	--muted-teal-3: rgb(214, 222, 219);
+	--icy-aqua: #afece7ff;
+	--icy-aqua-2: rgb(165, 230, 225);
+	--light-green: #81f499ff;
+}
+
+body {
+	background-color: var(--icy-aqua);
+	text-align: center;
+}
+
+.foodContainer {
+	background-color: var(--icy-aqua-2);
+	text-align: center;
+	padding: 1rem;
+	border-radius: 1rem;
+	justify-self: center;
+	flex: 1 1 auto;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	&:hover {
+		cursor: pointer;
+	}
+
+	> img {
+		width: 12rem;
+		border-radius: 1rem;
+	}
+
+	> h2 {
+		height: 4rem;
+	}
+}
+
+.menuContainer {
+	width: 95dvw;
+	padding: 2rem;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 2rem;
+}
+
+.filterBtn {
+	padding: 1rem;
+	border-radius: 1rem;
+	background-color: var(--light-green);
+}
+
+.controls {
+	display: flex;
+	padding: 1rem;
+}
+
+.filterDropdown {
+	padding: 8px 12px;
+	font-size: 16px;
+	border-radius: 6px;
+	border: 1px solid #ccc;
+}
